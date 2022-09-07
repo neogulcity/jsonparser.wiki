@@ -9,7 +9,7 @@ cmake --install ./build
   
 ## 2. Via vcpkg  
 Add vcpkg-configuration.json to your project.
-```
+```json
 {
     "registries": [
         {

@@ -8,7 +8,18 @@ cmake --install ./build
 ```
   
 ## 2. Via vcpkg  
-Add vcpkg-configuration.json to your project.
+Add vcpkg-configuration.json to your project.  
+### vcpkg.json
+```json
+{
+    "name": "sampleproject",
+    "version": "1.0.0",
+    "dependencies": [
+        "jsonparser"
+    ]
+}
+```
+### vcpkg-configuration.json
 ```json
 {
     "registries": [

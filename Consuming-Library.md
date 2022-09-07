@@ -7,4 +7,19 @@ cmake -B build -S .
 cmake --install ./build
 ```
   
-## 2. Via vcpkg
+## 2. Via vcpkg  
+Add vcpkg-configuration.json to your project.
+```
+{
+	"registries": [
+		{
+			"kind": "git",
+			"repository": "https://github.com/neogulcity/vcpkg-registry",
+			"baseline": "0dd4003ee45ef1fd25cf7da7aab50b76a8eab2bc",
+			"packages": [
+				"jsonparser"
+			]
+		}
+	]
+}
+```

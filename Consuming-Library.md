@@ -9,7 +9,6 @@ cmake --install ./build
   
 ## 2. Via vcpkg  
 Add vcpkg.json and vcpkg-configuration.json to your project.  
-As vcpkg package dependency you can manage jsonparser with vcpkg.  
   
 **vcpkg.json**
 ```json
@@ -38,3 +37,15 @@ As vcpkg package dependency you can manage jsonparser with vcpkg.
 ```
   
 ## Makefile with CMake
+Once you setup properly, find_package() command will be available with jsonparser.  
+Here is a sample CMakeLists.txt  
+```cmake
+cmake_minimum_required(VERSION 3.11)
+
+project(
+    SampleProject
+    VERSION 1.0.0
+    DESCRIPTION "Sample Project for using jsonparser."
+    LANGUAGES CXX
+)
+```

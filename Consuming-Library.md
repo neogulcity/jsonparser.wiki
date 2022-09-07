@@ -1,5 +1,5 @@
 We offer two options for using jsonparser with CMake.  
-## 1. Built in Cmake Install
+## 1. Built in CMake Install
 ```
 git clone https://github.com/neogulcity/jsonparser
 cd jsonparser

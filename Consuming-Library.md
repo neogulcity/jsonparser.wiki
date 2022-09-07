@@ -1,4 +1,4 @@
-We offer two options for using library with CMake.  
+We offer two options for using jsonparser with CMake.  
 ## 1. Built in Cmake Install
 ```
 git clone https://github.com/neogulcity/jsonparser

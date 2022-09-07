@@ -8,7 +8,8 @@ cmake --install ./build
 ```
   
 ## 2. Via vcpkg  
-Add vcpkg-configuration.json to your project.  
+Add vcpkg.json and vcpkg-configuration.json to your project.  
+As vcpkg package dependency you can manage jsonparser with vcpkg. 
 ### vcpkg.json
 ```json
 {

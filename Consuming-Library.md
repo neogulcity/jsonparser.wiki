@@ -6,3 +6,5 @@ cd jsonparser
 cmake -B build -S .
 cmake --install ./build
 ```
+  
+## 2. Via vcpkg

@@ -36,3 +36,5 @@ As vcpkg package dependency you can manage jsonparser with vcpkg.
     ]
 }
 ```
+  
+## Makefile with CMake

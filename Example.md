@@ -1,4 +1,4 @@
-## Example Code
+## Writing example.json
 ```cpp
 #include <fstream>
 #include <jsonparser/jsonparser.h>

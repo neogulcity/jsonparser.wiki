@@ -7,7 +7,7 @@ int main() {
     json config;
     config["version"] = "1.0.0";
 
-    std::string plugins = {"fmt", "spdlog"};
+    std::string plugins[2] = {"fmt", "spdlog"};
     config["dependencies"] = plugins;
 
     config["list"]["package1"] = 1;

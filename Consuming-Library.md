@@ -48,4 +48,17 @@ project(
     DESCRIPTION "Sample Project for using jsonparser."
     LANGUAGES CXX
 )
+
+find_package(jsonparser CONFIG REQUIRED)
+
+add_executable(
+    ${PROJECT_NAME}
+    ${CMAKE_CURRENT_SOURCE_DIR}/src/main.cpp
+)
+
+target_link_libraries(
+    ${PROJECT_NAME}
+    PRIVATE
+    jsonparser::jsonparser
+)
 ```

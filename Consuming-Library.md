@@ -27,7 +27,7 @@ Add vcpkg.json and vcpkg-configuration.json to your project.
         {
             "kind": "git",
             "repository": "https://github.com/neogulcity/vcpkg-registry",
-            "baseline": "0dd4003ee45ef1fd25cf7da7aab50b76a8eab2bc",
+            "baseline": "658878f7954991b9e2b73e88d81e734279fc9986",
             "packages": [
                 "jsonparser"
             ]
